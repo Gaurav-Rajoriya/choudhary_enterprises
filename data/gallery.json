@@ -1,0 +1,62 @@
+[
+ {
+  "src": "/assets/images/wooden-1.webp",
+  "alt": "Red and yellow handwoven wooden charpai on a terrace",
+  "pos": "50% 50%",
+  "wide": false
+ },
+ {
+  "src": "/assets/images/iron-2.webp",
+  "alt": "Pink and yellow handwoven iron charpai with fringe",
+  "pos": "50% 35%",
+  "wide": false
+ },
+ {
+  "src": "/assets/images/wooden-2.webp",
+  "alt": "Mustard diamond-weave wooden charpai in a garden",
+  "pos": "50% 55%",
+  "wide": true
+ },
+ {
+  "src": "/assets/images/folding-balcony.webp",
+  "alt": "Multicolour woven cot on a sunset balcony",
+  "pos": "50% 60%",
+  "wide": false
+ },
+ {
+  "src": "/assets/images/iron-1.webp",
+  "alt": "Navy and white handwoven iron charpai",
+  "pos": "50% 40%",
+  "wide": false
+ },
+ {
+  "src": "/assets/images/wooden-4.webp",
+  "alt": "Wooden charpai with carved legs on a lawn",
+  "pos": "50% 50%",
+  "wide": true
+ },
+ {
+  "src": "/assets/images/folding-interior.webp",
+  "alt": "Multicolour woven cot in a bright interior",
+  "pos": "50% 60%",
+  "wide": false
+ },
+ {
+  "src": "/assets/images/iron-4.webp",
+  "alt": "Black and mustard check iron charpai on grass",
+  "pos": "50% 50%",
+  "wide": false
+ },
+ {
+  "src": "/assets/images/about.webp",
+  "alt": "Two iron charpais in a warm arched interior",
+  "pos": "50% 50%",
+  "wide": true
+ },
+ {
+  "src": "/assets/images/folding-lawn.webp",
+  "alt": "Multicolour woven cot on a lawn with a cushion",
+  "pos": "50% 60%",
+  "wide": false
+ }
+]

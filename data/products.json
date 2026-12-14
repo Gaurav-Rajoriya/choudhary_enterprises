@@ -1,0 +1,277 @@
+{
+ "products": [
+  {
+   "id": "wooden-01",
+   "slug": "wooden-charpai-red-yellow",
+   "name": "Wooden Charpai, Red & Yellow Geometric Weave",
+   "category": "wooden",
+   "shortDescription": "Dark turned-wood frame with a red and yellow geometric handwoven bed.",
+   "description": "A handwoven charpai on a dark wooden frame with turned legs. The bed is woven in a red and yellow geometric pattern with a contrasting yellow border.",
+   "images": [
+    "/assets/images/wooden-1.webp"
+   ],
+   "materials": [
+    "Wooden frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Red and yellow geometric weave"
+   ],
+   "featured": true,
+   "pos": "50% 45%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Wooden frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "wooden-02",
+   "slug": "wooden-charpai-mustard-diamond",
+   "name": "Wooden Charpai, Mustard Diamond Weave",
+   "category": "wooden",
+   "shortDescription": "Wooden frame with a mustard diamond-pattern handwoven bed.",
+   "description": "A handwoven charpai on a dark wooden frame with a mustard diamond-pattern bed and a natural white weaving end.",
+   "images": [
+    "/assets/images/wooden-2.webp"
+   ],
+   "materials": [
+    "Wooden frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Mustard diamond weave"
+   ],
+   "featured": true,
+   "pos": "50% 55%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Wooden frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "wooden-03",
+   "slug": "wooden-charpai-mustard-and-navy",
+   "name": "Wooden Charpai, Mustard and Navy Pair",
+   "category": "wooden",
+   "shortDescription": "Two colourways on the same wooden frame style: mustard, and navy with white.",
+   "description": "The same wooden frame style shown in two handwoven colourways: mustard, and navy with white.",
+   "images": [
+    "/assets/images/wooden-3.webp"
+   ],
+   "materials": [
+    "Wooden frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Mustard",
+    "Navy and white"
+   ],
+   "featured": true,
+   "pos": "50% 60%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Wooden frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "wooden-04",
+   "slug": "wooden-charpai-mustard-carved-leg",
+   "name": "Wooden Charpai, Mustard Weave with Carved Legs",
+   "category": "wooden",
+   "shortDescription": "Mustard handwoven bed on a wooden frame with carved legs.",
+   "description": "A handwoven charpai with a mustard patterned bed and white rope detail, on a wooden frame with carved legs.",
+   "images": [
+    "/assets/images/wooden-4.webp"
+   ],
+   "materials": [
+    "Wooden frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Mustard weave"
+   ],
+   "featured": false,
+   "pos": "50% 50%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Wooden frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "iron-01",
+   "slug": "iron-charpai-navy-white",
+   "name": "Iron Charpai, Navy & White Pattern",
+   "category": "iron",
+   "shortDescription": "Black iron frame with a navy and white geometric handwoven bed.",
+   "description": "A handwoven charpai on a black iron frame, woven in a navy and white geometric pattern with white rope detail.",
+   "images": [
+    "/assets/images/iron-1.webp"
+   ],
+   "materials": [
+    "Iron frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Navy and white weave"
+   ],
+   "featured": true,
+   "pos": "50% 40%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Iron frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "iron-02",
+   "slug": "iron-charpai-pink-yellow",
+   "name": "Iron Charpai, Pink & Yellow with Fringe",
+   "category": "iron",
+   "shortDescription": "Pink and yellow diamond weave finished with a yellow fringe.",
+   "description": "A handwoven charpai with a pink and yellow diamond-pattern bed finished with a yellow fringe.",
+   "images": [
+    "/assets/images/iron-2.webp"
+   ],
+   "materials": [
+    "Iron frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Pink and yellow weave"
+   ],
+   "featured": true,
+   "pos": "50% 35%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Iron frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "iron-03",
+   "slug": "iron-charpai-tan-white",
+   "name": "Iron Charpai, Tan & White Diamond Weave",
+   "category": "iron",
+   "shortDescription": "Tan and white diamond handwoven bed on a black iron frame.",
+   "description": "A handwoven charpai with a tan and white diamond-pattern bed, tan frame binding and white rope detail.",
+   "images": [
+    "/assets/images/iron-3.webp"
+   ],
+   "materials": [
+    "Iron frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Tan and white weave"
+   ],
+   "featured": false,
+   "pos": "50% 45%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Iron frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  },
+  {
+   "id": "iron-04",
+   "slug": "iron-charpai-black-mustard",
+   "name": "Iron Charpai, Black & Mustard Check",
+   "category": "iron",
+   "shortDescription": "Black and mustard check weave on a black iron frame.",
+   "description": "A handwoven charpai with a black and mustard check-pattern bed and a mustard border, on a black iron frame.",
+   "images": [
+    "/assets/images/iron-4.webp"
+   ],
+   "materials": [
+    "Iron frame",
+    "Handwoven bed"
+   ],
+   "dimensions": null,
+   "variations": [
+    "Black and mustard weave"
+   ],
+   "featured": true,
+   "pos": "50% 50%",
+   "applications": [
+    "Homes",
+    "Gardens",
+    "Resorts and hotels",
+    "Outdoor spaces"
+   ],
+   "specifications": {
+    "Frame": "Iron frame",
+    "Bed": "Handwoven",
+    "Dimensions": null,
+    "Rope / weaving material": null,
+    "Finish": null
+   }
+  }
+ ]
+}

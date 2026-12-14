@@ -1,0 +1,18 @@
+[
+ {
+  "id": "wooden",
+  "slug": "wooden-charpai",
+  "name": "Wooden Charpai",
+  "intro": "Solid wooden frames with turned or carved legs, strung with handwoven geometric patterns in vibrant colour.",
+  "image": "/assets/images/wooden-3.webp",
+  "pos": "50% 60%"
+ },
+ {
+  "id": "iron",
+  "slug": "iron-charpai",
+  "name": "Iron Charpai",
+  "intro": "Slim iron frames carrying the same handwoven craft, in bold two-tone and multicolour patterns.",
+  "image": "/assets/images/iron-2.webp",
+  "pos": "50% 35%"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "title": "Residential spaces",
+  "text": "Daybed seating and lounging for living areas, verandas and balconies.",
+  "image": "/assets/images/folding-balcony.webp",
+  "pos": "50% 60%"
+ },
+ {
+  "title": "Gardens and outdoor settings",
+  "text": "Handwoven charpais suit lawns, terraces and courtyards.",
+  "image": "/assets/images/wooden-2.webp",
+  "pos": "50% 55%"
+ },
+ {
+  "title": "Resorts and hotels",
+  "text": "A traditional Indian seating option for hospitality spaces.",
+  "image": "/assets/images/resort.webp",
+  "pos": "50% 50%"
+ },
+ {
+  "title": "Traditional interiors",
+  "text": "Bold weaves that sit naturally in heritage-style interiors.",
+  "image": "/assets/images/about.webp",
+  "pos": "50% 50%"
+ },
+ {
+  "title": "Commercial furniture",
+  "text": "Suitability for commercial use is confirmed per product and specification.",
+  "image": "/assets/images/Commercial.jpg",
+  "pos": "50% 50%"
+ },
+ {
+  "title": "Wholesale supply",
+  "text": "Bulk supply to retailers, distributors and importers.",
+  "image": "/assets/images/bulk.jpeg",
+  "pos": "50% 50%"
+ },
+ {
+  "title": "Project enquiries",
+  "text": "Describe your project and we will discuss options.",
+  "image": "/assets/images/enquiry.webp",
+  "pos": "50% 50%"
+ }
+]

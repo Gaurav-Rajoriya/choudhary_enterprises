@@ -1,0 +1,136 @@
+{
+ "main": [
+  {
+   "label": "Home",
+   "href": "/"
+  },
+  {
+   "label": "About",
+   "href": "/about/",
+   "children": [
+    {
+     "label": "About Us",
+     "href": "/about/"
+    },
+    {
+     "label": "Our Story",
+     "href": "/our-story/"
+    },
+    {
+     "label": "Manufacturing Process",
+     "href": "/process/"
+    },
+    {
+     "label": "Craftsmanship",
+     "href": "/craftsmanship/"
+    },
+    {
+     "label": "Materials & Quality",
+     "href": "/materials-quality/"
+    }
+   ]
+  },
+  {
+   "label": "Collections",
+   "href": "/collections/",
+   "children": [
+    {
+     "label": "All Collections",
+     "href": "/collections/"
+    },
+    {
+     "label": "Wooden Charpai",
+     "href": "/collections/wooden-charpai/"
+    },
+    {
+     "label": "Iron Charpai",
+     "href": "/collections/iron-charpai/"
+    }
+   ]
+  },
+  {
+   "label": "Applications",
+   "href": "/applications/",
+   "children": [
+    {
+     "label": "Applications",
+     "href": "/applications/"
+    },
+    {
+     "label": "Hospitality Furniture",
+     "href": "/hospitality-furniture/"
+    }
+   ]
+  },
+  {
+   "label": "Customisation",
+   "href": "/customisation/"
+  },
+  {
+   "label": "Gallery",
+   "href": "/gallery/"
+  }
+ ],
+ "cta": {
+  "label": "Request an Enquiry",
+  "href": "/contact/"
+ },
+ "footerNav": [
+  {
+   "label": "Home",
+   "href": "/"
+  },
+  {
+   "label": "About Us",
+   "href": "/about/"
+  },
+  {
+   "label": "Manufacturing Process",
+   "href": "/process/"
+  },
+  {
+   "label": "Gallery",
+   "href": "/gallery/"
+  },
+  {
+   "label": "Bulk Orders",
+   "href": "/bulk-orders/"
+  },
+  {
+   "label": "Export & Global Buyers",
+   "href": "/export/"
+  },
+  {
+   "label": "FAQs",
+   "href": "/faq/"
+  },
+  {
+   "label": "Contact Us",
+   "href": "/contact/"
+  }
+ ],
+ "footerCollections": [
+  {
+   "label": "Wooden Charpai",
+   "href": "/collections/wooden-charpai/"
+  },
+  {
+   "label": "Iron Charpai",
+   "href": "/collections/iron-charpai/"
+  },
+  {
+   "label": "Customisation",
+   "href": "/customisation/"
+  },
+  {
+   "label": "Hospitality Furniture",
+   "href": "/hospitality-furniture/"
+  }
+ ],
+ "legal": [
+  {
+   "label": "Privacy Policy",
+   "href": "/privacy-policy/"
+  }
+ ]
+}

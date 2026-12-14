@@ -1,0 +1,37 @@
+[
+ {
+  "title": "Material selection",
+  "text": "Wood or iron for the frame and rope or yarn for the weave are chosen to suit the product.",
+  "image": "/assets/images/ps1.jpg"
+ },
+ {
+  "title": "Frame preparation",
+  "text": "Frame members are cut, shaped and prepared. Wooden frames may be turned or carved; iron frames are formed and joined.",
+  "image": "/assets/images/ps2.jpg"
+ },
+ {
+  "title": "Frame construction",
+  "text": "The wooden or iron frame is assembled and checked for stability before weaving.",
+  "image": "/assets/images/ps3.jpg"
+ },
+ {
+  "title": "Weaving",
+  "text": "The bed is handwoven across the frame in the chosen pattern and colourway.",
+  "image": "/assets/images/ps4.jpg"
+ },
+ {
+  "title": "Finishing",
+  "text": "Frame finish and weave edges are completed to the product design.",
+  "image": "/assets/images/ps5.jpg"
+ },
+ {
+  "title": "Quality inspection",
+  "text": "Frame, weave tension and finish are inspected before dispatch.",
+  "image": "/assets/images/ps6.jpg"
+ },
+ {
+  "title": "Packing and dispatch",
+  "text": "Products are packed for the buyer's shipping arrangement, discussed per order.",
+  "image": "/assets/images/ps7.jpg"
+ }
+]
