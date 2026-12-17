@@ -69,11 +69,15 @@
   {
    "label": "Gallery",
    "href": "/gallery/"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact/"
   }
  ],
  "cta": {
-  "label": "Request an Enquiry",
-  "href": "/contact/"
+  "label": "Pay Now",
+  "href": "https://razorpay.me/@choudharyinternationalenterpr"
  },
  "footerNav": [
   {
